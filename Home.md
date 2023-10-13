@@ -34,6 +34,11 @@
 ![](https://github.com/ByronCOR/Taller0001/blob/main/paso9java.jpg?raw=true)
 
 ### Instalación de NetBeans
+1. Ingresar al navegador web de su preferencia.
+
+![](https://github.com/ByronCOR/Taller0001/blob/main/paso1.jpg?raw=true)
+
+2. Se ingresa al siguiente URL: https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/12.1/netbeans-12.1-bin.zip
 ## Instalación de Lenguaje Python
 ### Instalación de Python
 ### Instalación de SublimeText
