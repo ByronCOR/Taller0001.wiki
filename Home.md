@@ -25,7 +25,13 @@
 
 6. Realizar el proceso de instalación.
 
+![](https://github.com/ByronCOR/Taller0001/blob/main/paso6java.jpg?raw=true)
 
+![](https://github.com/ByronCOR/Taller0001/blob/main/paso7java.jpg?raw=true)
+
+![](https://github.com/ByronCOR/Taller0001/blob/main/paso8java.jpg?raw=true)
+
+![](https://github.com/ByronCOR/Taller0001/blob/main/paso9java.jpg?raw=true)
 
 ### Instalación de NetBeans
 ## Instalación de Lenguaje Python
