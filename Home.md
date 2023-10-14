@@ -30,11 +30,26 @@
 ![](https://github.com/ByronCOR/Taller0001/blob/main/paso9java.jpg?raw=true)
 
 ### Instalación de NetBeans
-1. Ingresar al navegador web de su preferencia.
 
-![](https://github.com/ByronCOR/Taller0001/blob/main/paso1.jpg?raw=true)
+1. Se ingresa al siguiente URL: "https://netbeans.apache.org/download/index.html"
+2. Seleccionar la versión que mejor se le adapte a su computador.
 
-2. Se ingresa al siguiente URL: https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/12.1/netbeans-12.1-bin.zip
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso1NB.jpg)
+
+3.Ejecutar y dar permisos al instalador.
+
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso2NB.jpg)
+
+4. Realizar el proceso de instalación.
+
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso3NB.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso4NB.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso5NB.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso6NB.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso7NB.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso8NB.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso9NB.jpg)
+
 ## Instalación de Lenguaje Python
 ### Instalación de Python
 ### Instalación de SublimeText
