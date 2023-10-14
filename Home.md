@@ -15,7 +15,7 @@
 
 4. Ejecutar y dar permisos al instalador.
 
-![](https://github.com/ByronCOR/Taller0001/blob/main/paso5java.jpeg?raw=true)
+![](https://github.com/ByronCOR/Taller0001/blob/main/paso5.2java.jpg?raw=true)
 
 5. Realizar el proceso de instalación.
 
