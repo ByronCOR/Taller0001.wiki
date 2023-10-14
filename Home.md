@@ -47,7 +47,24 @@
 ![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso7NB.jpg)
 ![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso8NB.jpg)
 ![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso9NB.jpg)
+![](https://github.com/ByronCOR/Taller0001/blob/main/paso10NB.jpg?raw=true)
 
 ## Instalación de Lenguaje Python
 ### Instalación de Python
+1. Se ingresa al siguiente URL: "https://www.python.org/".
+2. Seleccionar y descargar el instalador que mejor se le adapte a su sistema operativo.
+
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso1P.jpg)
+
+3.Ejecutar y dar permisos al instalador.
+
+https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso2P.jpg
+
+4. Realizar el proceso de instalación.
+
+https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso3P.jpg
+https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso4P.jpg
+https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso5P.jpg
+https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso6P.jpg
+
 ### Instalación de SublimeText
