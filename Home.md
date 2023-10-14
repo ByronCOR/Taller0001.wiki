@@ -58,13 +58,13 @@
 
 3.Ejecutar y dar permisos al instalador.
 
-https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso2P.jpg
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso2P.jpg)
 
 4. Realizar el proceso de instalación.
 
-https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso3P.jpg
-https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso4P.jpg
-https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso5P.jpg
-https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso6P.jpg
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso3P.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso4P.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso5P.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso6P.jpg)
 
 ### Instalación de SublimeText
