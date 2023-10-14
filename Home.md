@@ -30,7 +30,7 @@
 ### Instalación de NetBeans
 
 1. Se ingresa al siguiente URL: "https://netbeans.apache.org/download/index.html"
-2. Seleccionar la versión que mejor se le adapte a su computador.
+2. Seleccionar y descargar la versión que mejor se le adapte a su computador.
 
 ![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso1NB.jpg)
 
@@ -74,3 +74,26 @@
 ![](https://raw.githubusercontent.com/ByronCOR/Taller0001/a05ff1dd6a1f81a3ad04b742f0dc5b40d4261037/paso6P.jpg)
 
 ### Instalación de SublimeText
+1. Se ingresa al siguiente URL: "https://www.sublimetext.com/"
+2. Seleccionar y descargar el instalador que mejor se le adapte a su sistema operativo.
+
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso1ST.jpg)
+
+3.Ejecutar y dar permisos al instalador.
+
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso2ST.jpg)
+
+4. Realizar el proceso de instalación.
+
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso3ST.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso4ST.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso5ST.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso6ST.jpg)
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso7ST.jpg)
+
+5.Validar la instalación
+
+![](https://raw.githubusercontent.com/ByronCOR/Taller0001/ac7662be21b0c67976d7d04eb0f068e28d3646e0/paso8ST.jpg)
+
+
+
