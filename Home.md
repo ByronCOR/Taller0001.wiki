@@ -30,7 +30,7 @@
 ### Instalación de NetBeans
 
 1. Se ingresa al siguiente URL: "https://netbeans.apache.org/download/index.html"
-2. Seleccionar y descargar la versión que mejor se le adapte a su computador.
+2. Seleccionar y descargar la versión del instalador que mejor se le adapte a su computador.
 
 ![](https://raw.githubusercontent.com/ByronCOR/Taller0001/350496580d6bfbe3b1eb05fc004fa20d90d925bf/paso1NB.jpg)
 
